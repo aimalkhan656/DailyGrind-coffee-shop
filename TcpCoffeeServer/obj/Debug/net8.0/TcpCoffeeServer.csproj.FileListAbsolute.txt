@@ -1,0 +1,14 @@
+C:\Users\ABC\Downloads\DailyGrind_React_TCP_Chatbot_Integrated\dailygrind-integrated\TcpCoffeeServer\bin\Debug\net8.0\TcpCoffeeServer.exe
+C:\Users\ABC\Downloads\DailyGrind_React_TCP_Chatbot_Integrated\dailygrind-integrated\TcpCoffeeServer\bin\Debug\net8.0\TcpCoffeeServer.deps.json
+C:\Users\ABC\Downloads\DailyGrind_React_TCP_Chatbot_Integrated\dailygrind-integrated\TcpCoffeeServer\bin\Debug\net8.0\TcpCoffeeServer.runtimeconfig.json
+C:\Users\ABC\Downloads\DailyGrind_React_TCP_Chatbot_Integrated\dailygrind-integrated\TcpCoffeeServer\bin\Debug\net8.0\TcpCoffeeServer.dll
+C:\Users\ABC\Downloads\DailyGrind_React_TCP_Chatbot_Integrated\dailygrind-integrated\TcpCoffeeServer\bin\Debug\net8.0\TcpCoffeeServer.pdb
+C:\Users\ABC\Downloads\DailyGrind_React_TCP_Chatbot_Integrated\dailygrind-integrated\TcpCoffeeServer\obj\Debug\net8.0\TcpCoffeeServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ABC\Downloads\DailyGrind_React_TCP_Chatbot_Integrated\dailygrind-integrated\TcpCoffeeServer\obj\Debug\net8.0\TcpCoffeeServer.AssemblyInfoInputs.cache
+C:\Users\ABC\Downloads\DailyGrind_React_TCP_Chatbot_Integrated\dailygrind-integrated\TcpCoffeeServer\obj\Debug\net8.0\TcpCoffeeServer.AssemblyInfo.cs
+C:\Users\ABC\Downloads\DailyGrind_React_TCP_Chatbot_Integrated\dailygrind-integrated\TcpCoffeeServer\obj\Debug\net8.0\TcpCoffeeServer.csproj.CoreCompileInputs.cache
+C:\Users\ABC\Downloads\DailyGrind_React_TCP_Chatbot_Integrated\dailygrind-integrated\TcpCoffeeServer\obj\Debug\net8.0\TcpCoffeeServer.dll
+C:\Users\ABC\Downloads\DailyGrind_React_TCP_Chatbot_Integrated\dailygrind-integrated\TcpCoffeeServer\obj\Debug\net8.0\refint\TcpCoffeeServer.dll
+C:\Users\ABC\Downloads\DailyGrind_React_TCP_Chatbot_Integrated\dailygrind-integrated\TcpCoffeeServer\obj\Debug\net8.0\TcpCoffeeServer.pdb
+C:\Users\ABC\Downloads\DailyGrind_React_TCP_Chatbot_Integrated\dailygrind-integrated\TcpCoffeeServer\obj\Debug\net8.0\TcpCoffeeServer.genruntimeconfig.cache
+C:\Users\ABC\Downloads\DailyGrind_React_TCP_Chatbot_Integrated\dailygrind-integrated\TcpCoffeeServer\obj\Debug\net8.0\ref\TcpCoffeeServer.dll
